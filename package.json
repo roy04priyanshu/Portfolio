@@ -1,0 +1,18 @@
+{
+  "name": "simple-dynamic-portfolio",
+  "version": "1.0.0",
+  "description": "Dynamic portfolio using HTML, CSS, JavaScript, Node.js and SQLite.",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "dev": "node --disable-warning=ExperimentalWarning server/index.js"
+  },
+  "keywords": [
+    "portfolio",
+    "node",
+    "sqlite",
+    "javascript"
+  ],
+  "author": "Priyanshu Roy",
+  "license": "MIT"
+}

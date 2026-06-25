@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Priyanshu Roy Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <h1>Priyanshu Roy</h1>
+      <div>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <p>Hello, I am</p>
+      <h2>Priyanshu Roy</h2>
+      <p>I build simple dynamic websites using HTML, CSS, JavaScript, Node.js and SQLite.</p>
+      <a class="button" href="#projects">See Projects</a>
+    </section>
+  </header>
+
+  <main>
+    <section class="section" id="skills">
+      <h2>Tech Stack</h2>
+      <p>These skills are loaded from SQLite.</p>
+      <div id="skills-list" class="skills-list"></div>
+    </section>
+
+    <section class="section" id="projects">
+      <h2>Projects</h2>
+      <p>These projects are loaded from SQLite.</p>
+      <div id="projects-list" class="projects-list"></div>
+    </section>
+
+    <section class="section admin-section">
+      <h2>Add New Data</h2>
+      <p>This is a simple form so you can add your own projects and tech stack.</p>
+
+      <div class="form-grid">
+        <form id="project-form" class="form-box">
+          <h3>Add Project</h3>
+          <input id="project-title" type="text" placeholder="Project title" required>
+          <textarea id="project-description" placeholder="Project description" required></textarea>
+          <input id="project-tech" type="text" placeholder="HTML, CSS, JavaScript" required>
+          <input id="project-live" type="text" placeholder="Live link optional">
+          <input id="project-github" type="text" placeholder="GitHub link optional">
+          <button type="submit">Save Project</button>
+        </form>
+
+        <form id="skill-form" class="form-box">
+          <h3>Add Skill</h3>
+          <input id="skill-name" type="text" placeholder="Skill name" required>
+          <input id="skill-category" type="text" placeholder="Category" required>
+          <button type="submit">Save Skill</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <h2>Contact</h2>
+      <form id="contact-form" class="contact-form">
+        <input id="contact-name" type="text" placeholder="Your name" required>
+        <input id="contact-email" type="email" placeholder="Your email" required>
+        <textarea id="contact-message" placeholder="Your message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with HTML, CSS, JavaScript, Node.js and SQLite.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
